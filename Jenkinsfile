@@ -6,7 +6,7 @@ def configmap = [
 ]
 
 if ( ! env.BRANCH_NAME.equalsIgnoreCase('main') ){
-    nodejsEKSpipeline(configmap)
+    javaEKSpipeline(configmap)
 }
 else{
     echo "Please follow the CR(change release) process"
